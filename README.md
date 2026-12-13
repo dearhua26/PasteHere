@@ -38,6 +38,10 @@ We believe in transparent and high-quality open source.
 *   **[Prompt Log](PROMPT_JOURNEY.md)**: The "AI Collaboration" process behind this tool.
 *   **[Changelog](CHANGELOG.md)**: Version history.
 *   **[Contributing](CONTRIBUTING.md)**: How to build and contribute.
+*   **[Security](SECURITY.md)**: How to report a security issue.
+
+## 🔍 Transparency
+PasteHere was built with AI assistance, and the full development process is documented in [PROMPT_JOURNEY.md](PROMPT_JOURNEY.md). You do not have to trust the prebuilt binary: the complete Windows source is in [Program.cs](Program.cs) (Chinese build: [Program_CN.cs](Program_CN.cs)), and you can rebuild it yourself with [build.bat](build.bat). The tool has no background process, no telemetry, and no network access except when you explicitly paste a direct file URL to download it.
 
 ---
 
@@ -57,7 +61,7 @@ We believe in transparent and high-quality open source.
 
 ### 🪟 Windows (Native)
 **Ultra-lightweight (12KB). Native .NET.**
-1. Download **[PasteHere.exe](https://github.com/santa1115/PasteHere/releases)**.
+1. Download **[PasteHere.exe](https://github.com/dearhua26/PasteHere/releases)**.
 2. Double-click to **Install**.
 3. Context Menu is ready!
 
