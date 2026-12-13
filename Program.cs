@@ -4,7 +4,7 @@
  * License: MIT
  * Description: A lightweight (13KB), native tool to paste clipboard content (Images, Text, Files) 
  *              directly into the file system. Zero dependencies.
- * repo: https://github.com/santa1115/PasteHere
+ * repo: https://github.com/dearhua26/PasteHere
  */
 
 using System;
